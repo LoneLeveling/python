@@ -2,7 +2,7 @@
 
 name=input("Enter your full name:")
 result=len(name) #len() method return the length of the string
-print(result)
+print(f"length of string is: {result}")
 
 result=name.find("h") #find(): return the 1st occurrence of a character
 print(result)
