@@ -1,4 +1,6 @@
 #Regex in python
+# .search(), .findAll()
+
 import re
 text = "Server01 failed with error 404"
 pattern=r"\d+"
@@ -14,3 +16,7 @@ if result:
     print(result)
 else:
     print("Pattern not found")
+
+    """regex: r"\d+" means:
+    - \d → Match any digit(0–9).
+    - + → Match one or more consecutive digits."""
